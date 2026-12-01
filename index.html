@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Goltz · Music for Twitch</title>
+<meta name="description" content="Joshua Goltz: music licensing, label relations and business development. A portfolio for the Head of Music role at Twitch.">
+<meta name="author" content="Joshua Goltz">
+<link rel="canonical" href="https://joshuagoltz.github.io/twitch/">
+<meta property="og:url" content="https://joshuagoltz.github.io/twitch/">
+<meta property="og:title" content="Joshua Goltz · Music for Twitch">
+<meta property="og:description" content="Signed UMG, Warner, Sony and Merlin for DJ streaming. 250+ label partners. 44M+ track catalog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0E0E10; --surface: #18181B; --line: #2E2E35; --text: #EFEFF1; --muted: #ADADB8;
+    --purple: #9146FF; --purple-soft: #BF94FF; --lime: #BEFF00;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font: 400 17px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .mono { font-family: "DM Mono", ui-monospace, monospace; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; }
+  .label { color: var(--purple-soft); display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .label::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  h1, h2, h3 { font-family: "Space Grotesk", Inter, sans-serif; font-weight: 700; letter-spacing: -.02em; line-height: 1.08; }
+  em { font-style: normal; color: var(--purple-soft); }
+  section { padding: 88px 0; border-top: 1px solid var(--line); }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(14,14,16,.88); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; gap: 16px; }
+  nav .name { font-family: "Space Grotesk"; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+  nav .name span { color: var(--purple); }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav ul a { text-decoration: none; color: var(--muted); }
+  nav ul a:hover { color: var(--text); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--purple); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; padding: 11px 18px; border-radius: 6px; transition: background .15s; }
+  .btn:hover { background: #772CE8; }
+  .btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); }
+  .btn.ghost:hover { border-color: var(--purple); }
+
+  /* hero */
+  .hero { padding: 104px 0 88px; border-top: 0; }
+  .live { display: inline-flex; align-items: center; gap: 8px; background: #EB0400; color: #fff; padding: 4px 10px; border-radius: 4px; margin-bottom: 28px; font-size: 12px; }
+  .live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #fff; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { .live::before { animation: none; } }
+  .hero h1 { font-size: clamp(40px, 7vw, 84px); max-width: 15ch; }
+  .hero h1 .hl { color: var(--bg); background: var(--lime); padding: 0 .12em; }
+  .hero p.lede { color: var(--muted); font-size: 20px; max-width: 58ch; margin: 28px 0 36px; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* numbers */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .stat { background: var(--surface); padding: 28px 24px; }
+  .stat b { display: block; white-space: nowrap; font-family: "Space Grotesk"; font-size: clamp(30px, 4.2vw, 46px); line-height: 1; margin-bottom: 12px; }
+  .stat .mono { color: var(--lime); font-size: 12px; line-height: 1.5; }
+
+  /* fit */
+  .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .fit .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 26px; }
+  .fit .ask { color: var(--muted); margin-bottom: 10px; }
+  .fit h3 { font-size: 22px; margin-bottom: 10px; }
+  .fit p { color: var(--muted); }
+
+  /* cases */
+  .case { display: grid; grid-template-columns: 280px 1fr; gap: 40px; padding: 40px 0; border-bottom: 1px solid var(--line); }
+  .case:last-child { border-bottom: 0; }
+  .case .meta h3 { font-size: 28px; margin-bottom: 8px; }
+  .case .meta .mono { color: var(--muted); display: block; margin-bottom: 6px; font-size: 12px; }
+  .case .meta .role { color: var(--purple-soft); font-weight: 500; }
+  .case ul { list-style: none; display: grid; gap: 14px; }
+  .case li { padding-left: 22px; position: relative; }
+  .case li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--purple); }
+  .case li strong { color: var(--text); }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .gallery { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+  .gallery figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .gallery figure.wide { grid-column: 1 / -1; }
+  .gallery a { display: block; background: #fff; }
+  .gallery img { display: block; width: 100%; height: auto; transition: opacity .15s; }
+  .gallery a:hover img { opacity: .9; }
+  .gallery figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); }
+  .gallery figcaption b { color: var(--text); font-weight: 600; }
+  .tag { font-family: "DM Mono"; font-size: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(145,70,255,.16); color: var(--purple-soft); }
+
+  /* plan */
+  .plan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: p; }
+  .phase { border-top: 3px solid var(--purple); padding-top: 22px; }
+  .phase .mono { color: var(--lime); }
+  .phase h3 { font-size: 24px; margin: 10px 0 14px; }
+  .phase ul { list-style: none; display: grid; gap: 10px; color: var(--muted); }
+  .phase li::before { content: "→ "; color: var(--purple-soft); }
+  .note { color: var(--muted); margin-top: 28px; font-size: 15px; }
+
+  /* timeline */
+  .tl { display: grid; gap: 0; }
+  .tl .row { display: grid; grid-template-columns: 170px 1fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .tl .row .mono { color: var(--muted); font-size: 12px; padding-top: 4px; }
+  .tl .row b { font-family: "Space Grotesk"; font-weight: 700; }
+  .tl .row span.t { color: var(--purple-soft); }
+  .tl .row p { color: var(--muted); font-size: 15px; }
+
+  /* skills */
+  .cols { display: grid; gap: 14px; }
+  .cols .row { display: grid; grid-template-columns: 170px 1fr; gap: 24px; }
+  .cols .mono { color: var(--purple-soft); font-size: 12px; padding-top: 4px; }
+
+  /* contact */
+  .contact { text-align: left; }
+  .contact h2 { font-size: clamp(34px, 5vw, 60px); max-width: 18ch; margin-bottom: 28px; }
+  .contact .links { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+  @media (max-width: 860px) {
+    .gallery { grid-template-columns: 1fr; }
+    nav ul { display: none; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .fit, .plan { grid-template-columns: 1fr; }
+    .case { grid-template-columns: 1fr; gap: 18px; }
+    .tl .row, .cols .row { grid-template-columns: 1fr; gap: 4px; }
+    section { padding: 64px 0; }
+    .hero { padding: 72px 0 64px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">JOSHUA GOLTZ<span>.</span></a>
+    <ul class="mono">
+      <li><a href="#fit">Fit</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#plan">90 days</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn" href="Joshua%20Goltz%20-%20CV%20-%20Twitch.pdf" download>CV (PDF)</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="live mono">Live</span>
+    <h1>I get labels to say <span class="hl">yes</span> to music played <em>live.</em></h1>
+    <p class="lede">17 years in music licensing, label relations and business development. I cofounded a DJ streaming service, signed all three majors and Merlin to it, built the partner ecosystem around it, and saw it through to its acquisition by Beatport in 2018. This page is for the Head of Music role at Twitch.</p>
+    <div class="ctas">
+      <a class="btn" href="mailto:joshgoltz@gmail.com?subject=Twitch%20Head%20of%20Music">Get in touch</a>
+      <a class="btn ghost" href="#plan">How I'd run the first 90 days</a>
+    </div>
+  </div>
+</header>
+
+<section id="numbers">
+  <div class="wrap">
+    <div class="label mono">By the numbers</div>
+    <div class="stats">
+      <div class="stat"><b>3 + Merlin</b><span class="mono">majors signed personally</span></div>
+      <div class="stat"><b>250+</b><span class="mono">labels &amp; content partners in two years</span></div>
+      <div class="stat"><b>44M+</b><span class="mono">track DJ streaming catalog</span></div>
+      <div class="stat"><b>$8M+</b><span class="mono">deals closed in five months</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fit">
+  <div class="wrap">
+    <div class="label mono">What the role asks · what I've done</div>
+    <div class="fit">
+      <div class="card">
+        <div class="mono ask">Licensing deals with rightsholders and digital music services</div>
+        <h3>Majors, Merlin and 250+ indies</h3>
+        <p>Personally negotiated and signed Universal, Warner, Sony and Merlin at Pulselocker. Many indie labels signed their first-ever on-demand streaming deal with us. Earlier, closed licensing agreements with major DSPs at INgrooves.</p>
+      </div>
+      <div class="card">
+        <div class="mono ask">Lead the DJ program and design deal structures</div>
+        <h3>Invented licensed DJ streaming</h3>
+        <p>Pulselocker was the first service to let DJs stream licensed tracks inside their DJ software; the category didn't exist before us. Built a 44M+ track catalog that DJs could play inside Pioneer, Serato and Virtual DJ, with B2B and B2B2C affiliate economics that worked for rightsholders, hardware and software partners.</p>
+      </div>
+      <div class="card">
+        <div class="mono ask">Music operations, vendors and reporting</div>
+        <h3>Royalty and reporting systems, owned end to end</h3>
+        <p>Product owner for royalty, publisher and collection-society reporting at Pulselocker. Overhauled licensing reporting and ran SoundExchange reconciliation at INgrooves. Ran reporting across licensing, royalty economics and vendor spend at Utopia Music.</p>
+      </div>
+      <div class="card">
+        <div class="mono ask">International experience across key music markets</div>
+        <h3>US, Canada, UK and all of the EEA</h3>
+        <p>Secured master rights and CMO/PRO agreements (ASCAP, BMI, SESAC, and pan-European licensing directly with PRS and PPL). Led a partnerships team in Berlin, San Francisco, Barcelona and London.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="label mono">Selected work</div>
+
+    <article class="case">
+      <div class="meta">
+        <span class="mono">Jan 2011 – Apr 2018</span>
+        <h3>Pulselocker</h3>
+        <div class="role">COO &amp; Cofounder · acquired by Beatport, 2018</div>
+      </div>
+      <div>
+        <ul>
+          <li><strong>Created the category:</strong> the first licensed streaming service DJs could play from inside their DJ software.</li>
+          <li><strong>Signed UMG, Warner, Sony and Merlin myself</strong>, then grew content partners from 0 to 50+ in under a year and 250+ within two.</li>
+          <li><strong>Built a 44M+ track catalog</strong>, the largest on-demand DJ library at the time.</li>
+          <li><strong>Integrated with Pioneer, Serato, Virtual DJ</strong> and others through negotiated OEM/ISV deals and API/SDK affiliate economics.</li>
+          <li><strong>Scaled from three countries to the whole EEA</strong>, with master rights and PRO/CMO coverage.</li>
+          <li><strong>Raised $10.5M</strong>, led the Series A, and owned strategy, P&amp;L and KPIs through the exit.</li>
+        </ul>
+        <div class="tags"><span class="tag">label relations</span><span class="tag">DJ licensing</span><span class="tag">deal structures</span><span class="tag">partner ecosystem</span></div>
+      </div>
+      <div class="gallery">
+        <figure class="wide"><a href="img/pulselocker-serato.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-serato.jpg" alt="Inside Serato DJ: Pulselocker playlists streaming straight into the DJ's library, ready to load onto a deck. The first time licensed streaming lived inside DJ software." loading="lazy"></a><figcaption><b>Inside Serato DJ.</b> Pulselocker playlists streaming straight into the DJ's library, ready to load onto a deck. The first time licensed streaming lived inside DJ software.</figcaption></figure>
+        <figure><a href="img/pulselocker-rekordbox.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-rekordbox.jpg" alt="Inside Pioneer DJ rekordbox: The same Pulselocker library and playlists, native in rekordbox." loading="lazy"></a><figcaption><b>Inside Pioneer DJ rekordbox.</b> The same Pulselocker library and playlists, native in rekordbox.</figcaption></figure>
+        <figure><a href="img/pulselocker-web-app.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-web-app.jpg" alt="Web app: Selector discovery, playlists with BPM and offline mode." loading="lazy"></a><figcaption><b>Web app.</b> Selector discovery, playlists with BPM and offline mode.</figcaption></figure>
+        <figure><a href="img/pulselocker-web-landing.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-web-landing.jpg" alt="Music Streaming for DJs: Sign-in and the landing page that pitched the new category." loading="lazy"></a><figcaption><b>Music Streaming for DJs.</b> Sign-in and the landing page that pitched the new category.</figcaption></figure>
+        <figure><a href="img/pulselocker-ios.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-ios.jpg" alt="iOS app: An infinite record crate in your pocket, synced with your DJ software." loading="lazy"></a><figcaption><b>iOS app.</b> An infinite record crate in your pocket, synced with your DJ software.</figcaption></figure>
+        <figure><a href="img/pulselocker-reporting-statements.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-reporting-statements.jpg" alt="Rightsholder revenue statements: The label-facing portal I specified and owned: monthly statements split by streaming, locker and purchase, with DDEX and Excel exports. Illustrative; provider and figures anonymized." loading="lazy"></a><figcaption><b>Rightsholder revenue statements.</b> The label-facing portal I specified and owned: monthly statements split by streaming, locker and purchase, with DDEX and Excel exports. Illustrative; provider and figures anonymized.</figcaption></figure>
+        <figure><a href="img/pulselocker-reporting-metrics.jpg" target="_blank" rel="noopener"><img src="img/pulselocker-reporting-metrics.jpg" alt="Interest metrics: Track-level usage and trend data for labels, filterable by label, artist, territory and release date. Illustrative; provider anonymized." loading="lazy"></a><figcaption><b>Interest metrics.</b> Track-level usage and trend data for labels, filterable by label, artist, territory and release date. Illustrative; provider anonymized.</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">
+        <span class="mono">Jul 2022 – Jan 2023</span>
+        <h3>Utopia Music</h3>
+        <div class="role">Senior Business &amp; Legal Affairs Director</div>
+      </div>
+      <div>
+        <ul>
+          <li><strong>$8M+ in commercial, content and technology contracts</strong> in five months, across multiple jurisdictions.</li>
+          <li><strong>Led product, engineering and strategy teams</strong> on global launches, with compliance and partner accountability frameworks.</li>
+          <li><strong>Architected a SaaS program</strong> for the Accelerate royalty platform so partners could onboard at scale.</li>
+        </ul>
+        <div class="tags"><span class="tag">royalties</span><span class="tag">cross-functional</span><span class="tag">reporting</span></div>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="meta">
+        <span class="mono">May 2018 – Present</span>
+        <h3>JJG Consulting</h3>
+        <div class="role">Startup Advisor · Board Advisor, Melodia</div>
+      </div>
+      <div>
+        <ul>
+          <li><strong>Advise AI, music-tech and media startups</strong> on GTM, partnerships, licensing and deal structure: AudioShake, Tuney.io, Melodia, Digital DJ Pool, My DJ Cloud, Anthems and Social Wise VR.</li>
+          <li><strong>Client products now run inside Apple, Meta, Hulu and Vice.</strong></li>
+          <li><strong>Helped a client win Sony Music's Music Demixing Challenge</strong> by leading the strategic conversations around it.</li>
+        </ul>
+        <div class="tags"><span class="tag">AI music</span><span class="tag">creator tech</span><span class="tag">IP licensing</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <div class="label mono">How I'd approach the first 90 days</div>
+    <div class="plan">
+      <div class="phase">
+        <span class="mono">Days 1–30 · Listen</span>
+        <h3>Know the room</h3>
+        <ul>
+          <li>Meet the team and agree on what each person owns</li>
+          <li>Sit with label, publisher and manager partners to hear what's working and what isn't</li>
+          <li>Watch a lot of music streams, DJ sets included, and talk to the streamers behind them</li>
+          <li>Map the current deals, renewal dates and reporting flows</li>
+        </ul>
+      </div>
+      <div class="phase">
+        <span class="mono">Days 31–60 · Decide</span>
+        <h3>Pick the bets</h3>
+        <ul>
+          <li>Set the metrics that say music on Twitch is growing</li>
+          <li>Find the gaps in the DJ program's deal structure and partner coverage</li>
+          <li>Shortlist the artist programs that move someone from first stream to a real career</li>
+          <li>Bring the artist and rightsholder view into the product roadmap</li>
+        </ul>
+      </div>
+      <div class="phase">
+        <span class="mono">Days 61–90 · Ship</span>
+        <h3>Put it in motion</h3>
+        <ul>
+          <li>Share a multi-year music strategy with leadership</li>
+          <li>Launch the first new partnership or program</li>
+          <li>Kick off renewals and new deals with clear economics</li>
+          <li>Run the first music business review</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">A starting point drawn from the public job description. I'd sharpen it with the team in week one.</p>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="label mono">Career</div>
+    <div class="tl">
+      <div class="row"><span class="mono">2018 – Present</span><div><b>JJG Consulting</b> · <span class="t">Consultant / Startup Advisor</span><p>AI, music-tech and media startups. Board Advisor, Melodia, since Mar 2024.</p></div></div>
+      <div class="row"><span class="mono">2022 – 2023</span><div><b>Utopia Music AG</b> · <span class="t">Senior Business &amp; Legal Affairs Director</span></div></div>
+      <div class="row"><span class="mono">2011 – 2018</span><div><b>Pulselocker Inc.</b> · <span class="t">COO &amp; Cofounder</span><p>Acquired by Beatport, 2018.</p></div></div>
+      <div class="row"><span class="mono">2010 – 2011</span><div><b>INgrooves Music Group</b> · <span class="t">Legal &amp; Business Affairs</span><p>DSP licensing, contract lifecycle, copyright compliance and disputes.</p></div></div>
+      <div class="row"><span class="mono">2009 – 2010</span><div><b>INgrooves Music Group</b> · <span class="t">Licensing Manager</span><p>Licensing reporting systems; SoundExchange audit and reconciliation.</p></div></div>
+      <div class="row"><span class="mono">2009 – 2010</span><div><b>Extended Play Artists</b> · <span class="t">Artist Manager &amp; Cofounder</span><p>Represented artists directly: their advocate and liaison to talent buyers, negotiating deals on their behalf.</p></div></div>
+      <div class="row"><span class="mono">2008 – 2009</span><div><b>Apple Inc.</b> · <span class="t">SMB Sales Lead</span><p>#1 seller in the O2O program, Q2 2009.</p></div></div>
+      <div class="row"><span class="mono">2007 – 2008</span><div><b>Alcoa Inc.</b> · <span class="t">Contract Manager</span></div></div>
+      <div class="row"><span class="mono">2000 – 2011</span><div><b>Inner Child Productions</b> · <span class="t">Principal &amp; Cofounder</span><p>Directed a bicoastal electronic music event production company for 11 years.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <div class="label mono">Also</div>
+    <div class="cols">
+      <div class="row"><span class="mono">Education</span><div>Certificate in Intellectual Property Law, NYU School of Professional Studies (GPA 4.0) · B.S. Business Administration, Duquesne University</div></div>
+      <div class="row"><span class="mono">Film</span><div>Executive Producer, <em>Cuba</em> for IMAX (BBC Earth / Golden Gate 3D / Giant Screen Films)</div></div>
+      <div class="row"><span class="mono">Out and about</span><div>MIDEM · ADE · SF Music Tech · Billboard · SXSW</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="label mono">Let's talk</div>
+    <h2>Happy to walk you through the <em>first 90 days.</em></h2>
+    <div class="links">
+      <a class="btn" href="mailto:joshgoltz@gmail.com?subject=Twitch%20Head%20of%20Music">joshgoltz@gmail.com</a>
+      <a class="btn ghost" href="tel:+14159351712">+1 415.935.1712</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/joshuagoltz/">LinkedIn</a>
+      <a class="btn ghost" href="Joshua%20Goltz%20-%20CV%20-%20Twitch.pdf" download>Download CV</a>
+    </div>
+    <p style="color:var(--muted)">San Francisco, CA · happy to relocate to Los Angeles.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Joshua Goltz · <a href="https://www.linkedin.com/in/joshuagoltz/">linkedin.com/in/joshuagoltz</a> · Not affiliated with Twitch.</div>
+</footer>
+
+</body>
+</html>
